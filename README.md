@@ -3,7 +3,7 @@ Um arquivo **```.h```** para a linguagem **C**, que possibilita o desenvolviment
 
 <div style="text-align: center;">
 
-  ![fileIcon|229](readmeAssets/fileIcon.png)
+  ![fileIcon|115](readmeAssets/fileIcon.png)
 
 </div>
 
