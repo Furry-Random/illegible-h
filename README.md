@@ -42,10 +42,7 @@ int main(void){
 }
 ```
 
-Para saber mais, recomendo assistir o vídeo abaixo:
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/NO1ywmO4rp8?si=HYfU4YIapibnVvza" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
+Para saber mais, recomendo assistir [este vídeo no YouTube](https://youtu.be/NO1ywmO4rp8?si=xUDfPWJw87oSteSe).
 
 Mas basicamente, podemos definir que **uma palavra deve ser trocada por outra coisa**, e essa outra coisa pode ser um símbolo, número e etc, e a ```illegible.h``` se aproveita justamente desse recurso, **nomeando símbolos, nomes reservados** e mais **como sequências de letras aleatórias do teclado**.
 
