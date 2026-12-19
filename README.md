@@ -89,7 +89,7 @@ E sim, as palavras ficam espaçadas, resultando em ` hello , world ! ` na tela.
 
 ## Como compilar um código que utiliza a `illegible.h`?
 
-Passe o seu código `.c` para o compilador e avise de parar na etapa do pré-processador `-E` e para pegar a saída e salvar em um arquivo `.pre.c` :
+Passe o seu código `.c` para o compilador e avise ele com a flag `-E` para parar de compilar após a etapa do pré-processador, e use a flag `-o` para salvar o código pré-processado em um arquivo `.pre.c` :
 
 ```bash
    gcc codigo.c -E -o codigo.pre.c
