@@ -97,7 +97,7 @@ Passe o seu código `.c` para o compilador e avise ele com a flag `-E` para para
 
 Não se preocupe caso o `GCC` exiba `warnings`.
 
-Após isso, compile normalmente passando o `yourCode.pre.c` para o compilador:
+Após isso, compile normalmente passando o `codigo.pre.c` para o compilador:
 
 ```bash
 gcc codigo.pre.c -o programa
