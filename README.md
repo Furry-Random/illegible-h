@@ -1,4 +1,5 @@
 # illegible-h
+
 Um arquivo **```.h```** para a linguagem **C**, que possibilita o desenvolvimento de códigos horríveis e completamente ilegíveis.
 
 <div style="text-align: center;">
@@ -8,11 +9,14 @@ Um arquivo **```.h```** para a linguagem **C**, que possibilita o desenvolviment
 </div>
 
 ## Porquê Funciona? 
+
 Um dos processos de compilação de um código fonte **C** é chamada de **pré processamento**, onde o compilador resolve todas as **diretivas de pré-processador**, como ```#include <nome_do_header.h>``` ou ```#define TAM_VETOR 10``` e etc.
 Essas diretivas não fazem parte da linguagem C, e após esse processo, o módulo compilador recebe do pré processador um código 100% nativo em linguagem C.
 
 ### Exemplo
+
 Observe o seguinte código:
+
 ```C
 #define NUMERO 5
 
@@ -47,6 +51,7 @@ Para saber mais, recomendo assistir [este vídeo no YouTube](https://youtu.be/NO
 Mas basicamente, podemos definir que **uma palavra deve ser trocada por outra coisa**, e essa outra coisa pode ser um símbolo, número e etc, e a ```illegible.h``` se aproveita justamente desse recurso, **nomeando símbolos, nomes reservados** e mais **como sequências de letras aleatórias do teclado**.
 
 ## Exemplo de ```illegible.h```
+
 O código abaixo imprime "hello, world!" na tela:
 
 ```C
@@ -101,6 +106,7 @@ gcc codigo.pre.c -o programa
 ## Clone este repositório
 
 Execute o seguinte comando:
+
 ```bash
 git clone https://github.com/Furry-Random/illegible-h.git
 ```
