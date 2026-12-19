@@ -2,7 +2,7 @@
 
 Um arquivo **`.h`** para a linguagem **C**, que possibilita o desenvolvimento de códigos horríveis e completamente ilegíveis.
 
-<div style="text-align: center;">
+<div align="center">
 
   ![fileIcon|115](readmeAssets/fileIcon.png)
 
