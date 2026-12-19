@@ -4,7 +4,7 @@ Um arquivo **`.h`** para a linguagem **C**, que possibilita o desenvolvimento de
 
 <div align="center">
 
-  ![fileIcon](readmeAssets/fileIcon.png)
+  ![illegibleFileIcon](readmeAssets/fileIcon.png)
 
 </div>
 
