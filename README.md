@@ -1,6 +1,6 @@
 # illegible-h
 
-Um arquivo **```.h```** para a linguagem **C**, que possibilita o desenvolvimento de códigos horríveis e completamente ilegíveis.
+Um arquivo **`.h`** para a linguagem **C**, que possibilita o desenvolvimento de códigos horríveis e completamente ilegíveis.
 
 <div style="text-align: center;">
 
@@ -10,7 +10,7 @@ Um arquivo **```.h```** para a linguagem **C**, que possibilita o desenvolviment
 
 ## Porquê Funciona? 
 
-Um dos processos de compilação de um código fonte **C** é chamada de **pré processamento**, onde o compilador resolve todas as **diretivas de pré-processador**, como ```#include <nome_do_header.h>``` ou ```#define TAM_VETOR 10``` e etc.
+Um dos processos de compilação de um código fonte **C** é chamada de **pré processamento**, onde o compilador resolve todas as **diretivas de pré-processador**, como `#include <nome_do_header.h>` ou `#define TAM_VETOR 10` e etc.
 Essas diretivas não fazem parte da linguagem C, e após esse processo, o módulo compilador recebe do pré processador um código 100% nativo em linguagem C.
 
 ### Exemplo
@@ -28,7 +28,7 @@ int main(void){
 }
 ```
 
-A diretriz  ```#define``` diz ao pré-processador que, toda vez que ele encontrar a palavra ```NUMERO``` no código, ele deve substituir a palavra pelo número literal ```5```, o código após o pré-processamento ficará + ou - assim:
+A diretriz  `#define` diz ao pré-processador que, toda vez que ele encontrar a palavra `NUMERO` no código, ele deve substituir a palavra pelo número literal `5`, o código após o pré-processamento ficará + ou - assim:
 
 ```C
 # 0 "exemplo.c"
@@ -48,9 +48,9 @@ int main(void){
 
 Para saber mais, recomendo assistir [este vídeo no YouTube](https://youtu.be/NO1ywmO4rp8?si=xUDfPWJw87oSteSe).
 
-Mas basicamente, podemos definir que **uma palavra deve ser trocada por outra coisa**, e essa outra coisa pode ser um símbolo, número e etc, e a ```illegible.h``` se aproveita justamente desse recurso, **nomeando símbolos, nomes reservados** e mais **como sequências de letras aleatórias do teclado**.
+Mas basicamente, podemos definir que **uma palavra deve ser trocada por outra coisa**, e essa outra coisa pode ser um símbolo, número e etc, e a `illegible.h` se aproveita justamente desse recurso, **nomeando símbolos, nomes reservados** e mais **como sequências de letras aleatórias do teclado**.
 
-## Exemplo de ```illegible.h```
+## Exemplo de `illegible.h`
 
 O código abaixo imprime "hello, world!" na tela:
 
@@ -85,19 +85,19 @@ int main ( void ) {
 }
 ```
 
-E sim, as palavras ficam espaçadas, resultando em ``` hello , world ! ``` na tela.
+E sim, as palavras ficam espaçadas, resultando em ` hello , world ! ` na tela.
 
-## Como compilar um código que utiliza a ```illegible.h```?
+## Como compilar um código que utiliza a `illegible.h`?
 
-Passe o seu código ```.c``` para o compilador e avise de parar na etapa do pré-processador ```-E``` e para pegar a saída e salvar em um arquivo ```.pre.c``` :
+Passe o seu código `.c` para o compilador e avise de parar na etapa do pré-processador `-E` e para pegar a saída e salvar em um arquivo `.pre.c` :
 
 ```bash
    gcc codigo.c -E -o codigo.pre.c
 ```
 
-Não se preocupe caso o ```GCC``` exiba ```warnings```.
+Não se preocupe caso o `GCC` exiba `warnings`.
 
-Após isso, compile normalmente passando o ```yourCode.pre.c``` para o compilador:
+Após isso, compile normalmente passando o `yourCode.pre.c` para o compilador:
 
 ```bash
 gcc codigo.pre.c -o programa
