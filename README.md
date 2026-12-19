@@ -107,12 +107,9 @@ git clone https://github.com/Furry-Random/illegible-h.git
 
 ## Licença
 
-O repositório está sobre a licença MIT, confira detalhes [clicando aqui](LICENSE), você pode fazer o que quiser, desde que você me dê os créditos e disponibilize o link do repositório:
-
-```txt
-https://github.com/Furry-Random/illegible-h
-```
+O repositório está sobre a licença MIT, confira detalhes [clicando aqui](LICENSE).
 
 bye bye!
 
 *FR!*
+
