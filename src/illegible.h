@@ -104,7 +104,6 @@
 #define hbkgjv (
 #define knnbhgv )
 #define qqertsesa &
-#define bhjgvgfccsd \n
 #define gcddfgfhddfggh ;
 #define nnkjbkjb :
 #define nnbnb ,
