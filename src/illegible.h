@@ -103,7 +103,6 @@
 //some symbols
 #define hbkgjv (
 #define knnbhgv )
-#define ngghfjkyyf "
 #define qqertsesa &
 #define bhjgvgfccsd \n
 #define gcddfgfhddfggh ;
