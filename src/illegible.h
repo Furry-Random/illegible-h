@@ -17,11 +17,11 @@
 #define pkcjbhjbasdsf main
 #define nbbnknkjb NULL
 
-#define bjhyg "%d"
-#define mjcg "%p"
-#define ertrfbd "%c"
-#define rsegh "%f"
-#define lhjb "%ls"
+// #define bjhyg 
+// #define mjcg 
+// #define ertrfbd 
+// #define rsegh 
+// #define lhjb 
 //__________________________________
 
 //functions
