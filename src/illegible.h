@@ -22,6 +22,8 @@
 // #define ertrfbd 
 // #define rsegh 
 // #define lhjb 
+// #define nkjbsdssa 
+// #define mnnmzxsa 
 //__________________________________
 
 //functions
@@ -50,11 +52,6 @@
 #define mlm tente
 #define bvbnvhg novamente
 #define bjhhbh quer
-//__________________________________
-
-//some words [en]
-#define nkjbsdssa hello
-#define mnnmzxsa world
 //__________________________________
 
 //some characters
