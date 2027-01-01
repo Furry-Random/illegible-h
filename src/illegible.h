@@ -24,6 +24,23 @@
 // #define lhjb 
 // #define nkjbsdssa 
 // #define mnnmzxsa 
+// #define nbhjvahdsd 
+// #define nbmn 
+// #define bkjcgbjkblv 
+// #define jnbjhbb 
+// #define bhjbjh 
+// #define dsfd 
+// #define assxsa 
+// #define njbhb 
+// #define jbbhb 
+// #define mjnkn 
+// #define sdcsd 
+// #define bhbds 
+// #define njnjk 
+// #define cvxcv 
+// #define mlm 
+// #define bvbnvhg 
+// #define bjhhbh 
 //__________________________________
 
 //functions
@@ -32,26 +49,6 @@
 #define bjhbjh srand
 #define njknjb rand
 #define dsad time
-//__________________________________
-
-//some words [pt-br]
-#define nbhjvahdsd entre
-#define nbmn era
-#define bkjcgbjkblv Ola
-#define jnbjhbb mundo
-#define bhjbjh digite
-#define dsfd tente
-#define assxsa advinhar
-#define njbhb numero
-#define jbbhb aleatorio
-#define mjnkn parabens
-#define sdcsd acertou
-#define bhbds um
-#define njnjk voce
-#define cvxcv errou
-#define mlm tente
-#define bvbnvhg novamente
-#define bjhhbh quer
 //__________________________________
 
 //some characters
