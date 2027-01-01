@@ -111,7 +111,11 @@
 #define sadsad >
 #define vcbvx <
 #define mjgzjhxbc *
+//__________________________________
+
+//some special sets of characters
 #define sdsad ---------------
+
 //__________________________________
 
 #endif 
